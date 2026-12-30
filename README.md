@@ -1,4 +1,4 @@
-<img src="hero-dark.svg?v=2" width="100%" alt="Sally Farrag, AI engineer in El Mansoura. I build computer vision systems with measured results.">
+<img src="hero-dark-2.svg" width="100%" alt="Sally Farrag, AI engineer in El Mansoura. I build computer vision systems with measured results.">
 
 <p>
   <a href="https://www.linkedin.com/in/sally-farrag-65a593338/"><img src="gold-linkedin.svg" height="36" alt="LinkedIn"></a>
