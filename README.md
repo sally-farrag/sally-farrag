@@ -11,8 +11,6 @@ I build end-to-end computer vision systems: the model, the interface around it, 
 
 ## Selected work
 
-Each card links to a public repository with working code. Where a repository is a new implementation rather than the original submission, its README says so.
-
 <table>
   <tr>
     <td width="50%" valign="top">
