@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sally Farrag, AI engineer in El Mansoura. I build computer vision systems with measured results.">
+  <rect width="1200" height="340" fill="#0b0d10"/>
+  <text x="60" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#ffffff">Sally Farrag</text>
+  <rect x="62" y="152" width="150" height="3" fill="#d4a437"/>
+  <text x="60" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#b9c2cc">AI engineer &#183; computer vision, LLMs and robotics</text>
+  <text x="60" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#6fd3ff">I build vision systems with measured results.</text>
+  <text x="60" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">Measured, not assumed.</text>
+
+  <g opacity="0.95">
+    <rect x="838" y="52" width="232" height="256" fill="none" stroke="#d4a437" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.75"/>
+    <path d="M838 74 L838 52 L860 52" fill="none" stroke="#d4a437" stroke-width="2.5"/>
+    <path d="M1070 52 L1070 74 M1070 286 L1070 308 M838 286 L838 308" fill="none" stroke="#d4a437" stroke-width="2.5"/>
+
+    <ellipse cx="954" cy="182" rx="92" ry="118" fill="none" stroke="#2a6f8f" stroke-width="1.5"/>
+    <ellipse cx="954" cy="182" rx="70" ry="100" fill="none" stroke="#2a6f8f" stroke-width="1" opacity="0.7"/>
+    <path d="M954 64 L954 300" stroke="#2a6f8f" stroke-width="1" opacity="0.6"/>
+    <path d="M862 160 L1046 160" stroke="#6fd3ff" stroke-width="1.2" opacity="0.8"/>
+    <path d="M862 182 L1046 182" stroke="#2a6f8f" stroke-width="1" opacity="0.6"/>
+    <path d="M880 236 L954 268 L1028 236" fill="none" stroke="#6fd3ff" stroke-width="1.2" opacity="0.8"/>
+    <path d="M905 150 L954 208 L1003 150" fill="none" stroke="#2a6f8f" stroke-width="1" opacity="0.7"/>
+
+    <g fill="#6fd3ff">
+      <circle cx="862" cy="160" r="3"/><circle cx="905" cy="150" r="3"/><circle cx="1003" cy="150" r="3"/><circle cx="1046" cy="160" r="3"/>
+      <circle cx="954" cy="208" r="3"/><circle cx="880" cy="236" r="3"/><circle cx="954" cy="268" r="3"/><circle cx="1028" cy="236" r="3"/>
+      <circle cx="954" cy="64" r="3"/><circle cx="954" cy="300" r="3"/><circle cx="862" cy="182" r="3"/><circle cx="1046" cy="182" r="3"/>
+      <circle cx="954" cy="182" r="3.5" fill="#d4a437"/>
+    </g>
+    <g stroke="#d4a437" stroke-width="1.6" fill="none">
+      <path d="M892 152 q14 -12 28 0 q-14 12 -28 0"/>
+      <path d="M988 152 q14 -12 28 0 q-14 12 -28 0"/>
+    </g>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="15">
+    <rect x="700" y="296" width="118" height="26" rx="13" fill="none" stroke="#2a6f8f"/>
+    <text x="759" y="314" text-anchor="middle" fill="#6fd3ff">94% sens</text>
+    <rect x="828" y="296" width="112" height="26" rx="13" fill="none" stroke="#2a6f8f"/>
+    <text x="884" y="314" text-anchor="middle" fill="#6fd3ff">92% spec</text>
+    <rect x="950" y="296" width="112" height="26" rx="13" fill="none" stroke="#2a6f8f"/>
+    <text x="1006" y="314" text-anchor="middle" fill="#6fd3ff">640 ms</text>
+  </g>
+</svg>

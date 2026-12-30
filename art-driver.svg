@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" aria-label="A face mesh with eye landmarks, and an alert raised when the eyes close">
+  <rect width="640" height="280" fill="#0b0d10"/>
+  <rect x="30" y="30" width="270" height="220" fill="none" stroke="#d4a437" stroke-width="1.4" stroke-dasharray="6 6" opacity="0.7"/>
+  <path d="M30 50 L30 30 L50 30 M300 30 L300 50 M300 250 L300 230 M30 250 L30 230" fill="none" stroke="#d4a437" stroke-width="2.4"/>
+  <ellipse cx="165" cy="140" rx="78" ry="100" fill="none" stroke="#2a6f8f" stroke-width="1.4"/>
+  <ellipse cx="165" cy="140" rx="58" ry="82" fill="none" stroke="#2a6f8f" stroke-width="1" opacity="0.6"/>
+  <path d="M87 124 L243 124" stroke="#6fd3ff" stroke-width="1.2" opacity="0.85"/>
+  <path d="M108 108 q22 -14 44 0 q-22 10 -44 0" fill="none" stroke="#d4a437" stroke-width="1.6"/>
+  <path d="M178 108 q22 -14 44 0 q-22 10 -44 0" fill="none" stroke="#d4a437" stroke-width="1.6"/>
+  <path d="M165 124 L150 168 L165 176" fill="none" stroke="#2a6f8f" stroke-width="1.2"/>
+  <path d="M136 200 q29 14 58 0" fill="none" stroke="#6fd3ff" stroke-width="1.4"/>
+  <g fill="#6fd3ff">
+    <circle cx="87" cy="124" r="3"/><circle cx="243" cy="124" r="3"/><circle cx="130" cy="108" r="2.6"/><circle cx="200" cy="108" r="2.6"/>
+    <circle cx="165" cy="176" r="3"/><circle cx="136" cy="200" r="2.6"/><circle cx="194" cy="200" r="2.6"/><circle cx="165" cy="240" r="2.6"/>
+    <circle cx="165" cy="40" r="2.6"/>
+  </g>
+  <g transform="translate(400,60)">
+    <path d="M60 0 L120 104 L0 104 Z" fill="none" stroke="#d4a437" stroke-width="2.4"/>
+    <rect x="56" y="34" width="8" height="34" rx="4" fill="#d4a437"/>
+    <circle cx="60" cy="84" r="5" fill="#d4a437"/>
+  </g>
+  <text x="400" y="200" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#8b949e">eyes closed 1.2 s</text>
+  <text x="400" y="228" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#6fd3ff">alert sent</text>
+</svg>

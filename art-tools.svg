@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="The tools I work with, listed in full below">
+  <rect width="1200" height="96" fill="#0b0d10"/>
+  <path d="M0 48 h60" stroke="#d4a437" stroke-width="2"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="20" fill="#6fd3ff">
+    <text x="80" y="55">Python</text>
+    <text x="190" y="55">PyTorch</text>
+    <text x="300" y="55">TensorFlow</text>
+    <text x="430" y="55">OpenCV</text>
+    <text x="530" y="55">YOLOv8</text>
+    <text x="635" y="55">MediaPipe</text>
+    <text x="760" y="55">C++</text>
+    <text x="825" y="55">Java</text>
+    <text x="895" y="55">SQL</text>
+    <text x="955" y="55">REST APIs</text>
+    <text x="1070" y="55">Arduino</text>
+  </g>
+  <path d="M0 84 h1200" stroke="#2a6f8f" stroke-width="1"/>
+</svg>
