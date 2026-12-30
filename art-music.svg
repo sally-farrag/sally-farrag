@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" aria-label="A waveform and a mel spectrogram, classified as music genre and speech emotion">
+  <rect width="640" height="280" fill="#0b0d10"/>
+  <rect x="18" y="18" width="604" height="244" fill="none" stroke="#2a6f8f" stroke-width="1" opacity="0.55"/>
+  <text x="34" y="46" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#8b949e">music</text>
+  <text x="560" y="46" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#8b949e">speech</text>
+  <path d="M30.0,140.0 L34.2,150.1 L38.5,160.1 L42.7,169.6 L46.9,178.0 L51.2,185.1 L55.4,190.3 L59.7,193.4 L63.9,194.2 L68.1,192.6 L72.4,188.4 L76.6,181.9 L80.8,173.2 L85.1,162.7 L89.3,150.7 L93.6,137.7 L97.8,124.4 L102.0,111.3 L106.3,99.0 L110.5,88.1 L114.7,79.2 L119.0,72.8 L123.2,69.1 L127.5,68.6 L131.7,71.4 L135.9,77.4 L140.2,86.5 L144.4,98.4 L148.6,112.7 L152.9,128.8 L157.1,145.9 L161.4,162.3 L165.6,177.1 L169.8,189.7 L174.1,199.7 L178.3,206.7 L182.5,210.4 L186.8,210.9 L191.0,208.3 L195.3,202.7 L199.5,194.6 L203.7,184.3 L208.0,172.5 L212.2,159.6 L216.4,146.4 L220.7,133.3 L224.9,121.1 L229.2,110.1 L233.4,100.8 L237.6,93.6 L241.9,88.8 L246.1,86.3 L250.3,86.4 L254.6,88.8 L258.8,93.4 L263.1,99.8 L267.3,107.9 L271.5,117.0 L275.8,126.8 L280.0,136.9" fill="none" stroke="#d4a437" stroke-width="1.6" opacity="0.9"/>
+  <line x1="30" y1="140" x2="280" y2="140" stroke="#2a6f8f" stroke-width="0.8" opacity="0.6"/>
+  <g fill="#6fd3ff" opacity="0.85">
+    <rect x="340" y="164.4" width="12" height="55.6" rx="2"/>
+    <rect x="356" y="137.0" width="12" height="83.0" rx="2"/>
+    <rect x="372" y="114.6" width="12" height="105.4" rx="2"/>
+    <rect x="388" y="156.1" width="12" height="63.9" rx="2"/>
+    <rect x="404" y="185.7" width="12" height="34.3" rx="2"/>
+    <rect x="420" y="143.8" width="12" height="76.2" rx="2"/>
+    <rect x="436" y="134.3" width="12" height="85.7" rx="2"/>
+    <rect x="452" y="129.9" width="12" height="90.1" rx="2"/>
+    <rect x="468" y="174.5" width="12" height="45.5" rx="2"/>
+    <rect x="484" y="161.8" width="12" height="58.2" rx="2"/>
+    <rect x="500" y="139.2" width="12" height="80.8" rx="2"/>
+    <rect x="516" y="134.5" width="12" height="85.5" rx="2"/>
+    <rect x="532" y="149.5" width="12" height="70.5" rx="2"/>
+    <rect x="548" y="183.7" width="12" height="36.3" rx="2"/>
+    <rect x="564" y="149.1" width="12" height="70.9" rx="2"/>
+    <rect x="580" y="128.2" width="12" height="91.8" rx="2"/>
+    <rect x="596" y="127.0" width="12" height="93.0" rx="2"/>
+    <rect x="612" y="166.8" width="12" height="53.2" rx="2"/>
+  </g>
+  <line x1="340" y1="220" x2="620" y2="220" stroke="#2a6f8f" stroke-width="1" opacity="0.7"/>
+  <text x="34" y="248" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8b949e">GTZAN · RAVDESS</text>
+</svg>

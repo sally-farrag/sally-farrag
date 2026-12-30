@@ -11,6 +11,8 @@ I build end-to-end computer vision systems: the model, the interface around it, 
 
 ## Selected work
 
+Five projects, each linking to a repository with the code, how to run it and what was measured.
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -42,6 +44,15 @@ I build end-to-end computer vision systems: the model, the interface around it, 
       <p><code>Arduino</code> <code>robotics</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sally-farrag/music-genre-and-speech-emotion-classification"><img src="art-music.svg" width="100%" alt="A waveform and a mel spectrogram, classified as music genre and speech emotion"></a>
+      <h3><a href="https://github.com/sally-farrag/music-genre-and-speech-emotion-classification">Music Genre and Speech Emotion Classification</a></h3>
+      <p>Two audio case studies: music genre on GTZAN and speech emotion on RAVDESS, each solved with a CNN on mel spectrograms and a Gaussian mixture baseline, then compared on the same split.</p>
+      <p><code>audio</code> <code>CNN</code> <code>GMM</code> <code>Librosa</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Tools
@@ -66,6 +77,13 @@ I build end-to-end computer vision systems: the model, the interface around it, 
 - B.Sc. in Computer Science and Artificial Intelligence, Pharos University in Alexandria, 2022 to 2026.
 - Diploma in Data Science and Artificial Intelligence, AMIT Learning, 2025.
 - Robotics Training, Arabian Academy, 2024.
+
+## Recognition
+
+Results worth naming, from coursework and projects.
+
+- Graduation project, FAST Driver Monitor, graded A+ at Pharos University in Alexandria.
+- Two audio classification case studies (GTZAN, RAVDESS), each compared against a classical baseline.
 
 ## Connect
 
