@@ -1,30 +1,55 @@
+<img src="hero-dark.svg" width="100%" alt="Sally Farrag, AI engineer in El Mansoura. I build computer vision systems with measured results.">
+
+<p>
+  <a href="https://www.linkedin.com/in/sally-farrag-65a593338/"><img src="gold-linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="https://github.com/sally-farrag"><img src="gold-github.svg" height="36" alt="GitHub"></a>
+</p>
+
 I'm an AI engineer in El Mansoura, Egypt. I graduated in 2026 with a B.Sc. in Computer Science and Artificial Intelligence from Pharos University in Alexandria.
 
 I build end-to-end computer vision systems: the model, the interface around it, and the measurements that show whether it works. My graduation project ran in real time and reported its own sensitivity, specificity and alert latency.
 
 ## Selected work
 
-**Real-Time Driver Monitoring System** (Graduation Project, Grade A+)
-Detects drowsiness, yawning, distraction and dangerous driving. MediaPipe Face Mesh for facial landmarks, YOLOv8 for object detection, and a mobile-controlled web interface for live monitoring and alerts. Measured 94% sensitivity and 92% specificity for drowsiness, with 640 ms average alert latency.
-
-`computer vision` `YOLOv8` `MediaPipe` `real time`
-
-**Rescue Robot**
-Autonomous robot for disaster recovery: its sensors detect victims and send emergency alerts.
-
-`robotics` `sensors` `autonomous navigation`
-
-**Wearable Activity Tracker**
-Smart wearable that recognises human activity with neural networks.
-
-`neural networks` `wearables`
-
-**Distance Measurement Robot**
-Arduino-based robot for obstacle detection and autonomous navigation.
-
-`Arduino` `robotics`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="art-driver.svg" width="100%" alt="A face mesh with eye landmarks, and an alert raised when the eyes close">
+      <h3>Real-Time Driver Monitoring System</h3>
+      <p>Graduation project, Grade A+. Detects drowsiness, yawning, distraction and dangerous driving. MediaPipe Face Mesh for facial landmarks, YOLOv8 for object detection, and a mobile-controlled web interface for live monitoring and alerts.</p>
+      <p>Measured 94% sensitivity and 92% specificity for drowsiness, with 640 ms average alert latency.</p>
+      <p><code>computer vision</code> <code>YOLOv8</code> <code>MediaPipe</code> <code>real time</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="art-rescue.svg" width="100%" alt="A tracked robot crossing rubble, sending a signal out to a receiver">
+      <h3>Rescue Robot</h3>
+      <p>An autonomous robot for disaster recovery: its sensors detect victims and it sends an emergency alert.</p>
+      <p><code>robotics</code> <code>sensors</code> <code>autonomous navigation</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="art-wearable.svg" width="100%" alt="A wearable watch with a motion signal turning into an activity label">
+      <h3>Wearable Activity Tracker</h3>
+      <p>A smart wearable that recognises human activity with neural networks.</p>
+      <p><code>neural networks</code> <code>wearables</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="art-distance.svg" width="100%" alt="A robot measuring distance to a wall with sonar arcs and a ruler">
+      <h3>Distance Measurement Robot</h3>
+      <p>An Arduino-based robot for obstacle detection and autonomous navigation.</p>
+      <p><code>Arduino</code> <code>robotics</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Tools
+
+<img src="art-tools.svg" width="100%" alt="The tools I work with, listed in full below">
+
+<details>
+<summary>Full list by area</summary>
 
 | Area | What I use |
 | :-- | :-- |
@@ -33,6 +58,8 @@ Arduino-based robot for obstacle detection and autonomous navigation.
 | **Data and interfaces** | SQL, REST APIs, web interfaces for live monitoring |
 | **Hardware** | Arduino |
 | **Delivery** | Git, GitHub |
+
+</details>
 
 ## Education
 
@@ -43,3 +70,5 @@ Arduino-based robot for obstacle detection and autonomous navigation.
 ## Connect
 
 Working on computer vision or applied AI? Find me on [LinkedIn](https://www.linkedin.com/in/sally-farrag-65a593338/).
+
+<img src="art-footer.svg" width="100%" alt="">
