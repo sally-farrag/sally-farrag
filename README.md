@@ -57,7 +57,7 @@ Five projects, each linking to a repository with the code, how to run it and wha
 
 ## Tools
 
-<img src="art-tools.svg" width="100%" alt="The tools I work with, listed in full below">
+<img src="art-tools-2.svg" width="100%" alt="The tools I work with, listed in full below">
 
 <details>
 <summary>Full list by area</summary>
@@ -89,4 +89,4 @@ Results worth naming, from coursework and projects.
 
 Working on computer vision or applied AI? Find me on [LinkedIn](https://www.linkedin.com/in/sally-farrag-65a593338/).
 
-<img src="art-footer.svg" width="100%" alt="">
+<img src="art-footer-2.svg" width="100%" alt="">
