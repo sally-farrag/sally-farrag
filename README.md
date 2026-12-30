@@ -30,13 +30,13 @@ I build end-to-end computer vision systems: the model, the interface around it, 
   <tr></tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="art-wearable.svg" width="100%" alt="A wearable watch with a motion signal turning into an activity label">
+      <img src="art-wearable-2.svg" width="100%" alt="A wearable watch with a motion signal turning into an activity label">
       <h3>Wearable Activity Tracker</h3>
       <p>A smart wearable that recognises human activity with neural networks.</p>
       <p><code>neural networks</code> <code>wearables</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="art-distance.svg" width="100%" alt="A robot measuring distance to a wall with sonar arcs and a ruler">
+      <img src="art-distance-2.svg" width="100%" alt="A robot measuring distance to a wall with sonar arcs and a ruler">
       <h3>Distance Measurement Robot</h3>
       <p>An Arduino-based robot for obstacle detection and autonomous navigation.</p>
       <p><code>Arduino</code> <code>robotics</code></p>
