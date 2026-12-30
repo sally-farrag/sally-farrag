@@ -11,18 +11,20 @@ I build end-to-end computer vision systems: the model, the interface around it, 
 
 ## Selected work
 
+Each card links to a public repository with working code. Where a repository is a new implementation rather than the original submission, its README says so.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="art-driver.svg" width="100%" alt="A face mesh with eye landmarks, and an alert raised when the eyes close">
-      <h3>Real-Time Driver Monitoring System</h3>
+      <a href="https://github.com/sally-farrag/fast-driver-monitor"><img src="art-driver.svg" width="100%" alt="A face mesh with eye landmarks, and an alert raised when the eyes close"></a>
+      <h3><a href="https://github.com/sally-farrag/fast-driver-monitor">Real-Time Driver Monitoring System</a></h3>
       <p>Graduation project, Grade A+. Detects drowsiness, yawning, distraction and dangerous driving. MediaPipe Face Mesh for facial landmarks, YOLOv8 for object detection, and a mobile-controlled web interface for live monitoring and alerts.</p>
       <p>Measured 94% sensitivity and 92% specificity for drowsiness, with 640 ms average alert latency.</p>
       <p><code>computer vision</code> <code>YOLOv8</code> <code>MediaPipe</code> <code>real time</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="art-rescue.svg" width="100%" alt="A tracked robot crossing rubble, sending a signal out to a receiver">
-      <h3>Rescue Robot</h3>
+      <a href="https://github.com/sally-farrag/rescue-robot"><img src="art-rescue.svg" width="100%" alt="A tracked robot crossing rubble, sending a signal out to a receiver"></a>
+      <h3><a href="https://github.com/sally-farrag/rescue-robot">Rescue Robot</a></h3>
       <p>An autonomous robot for disaster recovery: its sensors detect victims and it sends an emergency alert.</p>
       <p><code>robotics</code> <code>sensors</code> <code>autonomous navigation</code></p>
     </td>
@@ -30,14 +32,14 @@ I build end-to-end computer vision systems: the model, the interface around it, 
   <tr></tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="art-wearable-2.svg" width="100%" alt="A wearable watch with a motion signal turning into an activity label">
-      <h3>Wearable Activity Tracker</h3>
+      <a href="https://github.com/sally-farrag/wearable-activity-recognition"><img src="art-wearable-2.svg" width="100%" alt="A wearable watch with a motion signal turning into an activity label"></a>
+      <h3><a href="https://github.com/sally-farrag/wearable-activity-recognition">Wearable Activity Tracker</a></h3>
       <p>A smart wearable that recognises human activity with neural networks.</p>
       <p><code>neural networks</code> <code>wearables</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="art-distance-2.svg" width="100%" alt="A robot measuring distance to a wall with sonar arcs and a ruler">
-      <h3>Distance Measurement Robot</h3>
+      <a href="https://github.com/sally-farrag/distance-measurement-robot"><img src="art-distance-2.svg" width="100%" alt="A robot measuring distance to a wall with sonar arcs and a ruler"></a>
+      <h3><a href="https://github.com/sally-farrag/distance-measurement-robot">Distance Measurement Robot</a></h3>
       <p>An Arduino-based robot for obstacle detection and autonomous navigation.</p>
       <p><code>Arduino</code> <code>robotics</code></p>
     </td>
